@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Loop Club | Wear Your Mood</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="announcement">
+        <div class="announcement-track">
+            FREE SHIPPING ABOVE ₹999 ✦ NEW DROP LIVE ✦ MADE FOR MAIN CHARACTERS ✦
+            FREE SHIPPING ABOVE ₹999 ✦ NEW DROP LIVE ✦ MADE FOR MAIN CHARACTERS ✦
+        </div>
+    </div>
+
+    <header class="navbar">
+        <a href="#" class="logo">LOOP<span>CLUB</span></a>
+
+        <nav class="nav-links">
+            <a href="#shop">Shop</a>
+            <a href="#story">Our Story</a>
+            <a href="#newsletter">Club Mail</a>
+        </nav>
+
+        <a class="cart-button" href="cart.html">
+            Cart <span id="cartCount">0</span>
+        </a>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="hero-sticker sticker-one">100%<br>GOOD<br>VIBES</div>
+            <div class="hero-sticker sticker-two">NEW<br>DROP!</div>
+
+            <div class="hero-content">
+                <p class="eyebrow">Fresh fits for loud personalities</p>
+
+                <h1>
+                    WEAR<br>
+                    YOUR
+                    <span>MOOD.</span>
+                </h1>
+
+                <p class="hero-description">
+                    Playful streetwear made for people who refuse to dress boring.
+                    Pick a fit, add some chaos, and make it yours.
+                </p>
+
+                <div class="hero-buttons">
+                    <a href="#shop" class="primary-button">Shop the drop ↗</a>
+                    <a href="#story" class="secondary-button">Meet the club</a>
+                </div>
+            </div>
+
+            <div class="hero-visual">
+                <div class="image-frame">
+                    <img class="hero-image" src="images/hero-model.jpg" alt="Model wearing colourful streetwear">
+                </div>
+
+                <div class="scribble">✦ stay weird ✦</div>
+            </div>
+        </section>
+
+        <section class="features">
+            <article class="feature pink">
+                <span>01</span>
+                <h3>Comfy Stuff</h3>
+                <p>Soft fabrics built for long days and lazy Sundays.</p>
+            </article>
+
+            <article class="feature yellow">
+                <span>02</span>
+                <h3>Small Drops</h3>
+                <p>Limited collections, so your outfit stays special.</p>
+            </article>
+
+            <article class="feature blue">
+                <span>03</span>
+                <h3>Big Energy</h3>
+                <p>Clothes designed to be noticed from across the room.</p>
+            </article>
+        </section>
+
+        <section class="shop-section" id="shop">
+            <div class="section-heading">
+                <div>
+                    <p class="eyebrow">Choose your character</p>
+                    <h2>THE LATEST DROP</h2>
+                </div>
+
+                <div class="filters">
+                    <button class="filter active" data-filter="all">All</button>
+                    <button class="filter" data-filter="tees">Tees</button>
+                    <button class="filter" data-filter="hoodies">Hoodies</button>
+                    <button class="filter" data-filter="accessories">Extras</button>
+                </div>
+            </div>
+
+            <div class="product-grid">
+                <article class="product-card" data-category="tees">
+                    <div class="product-image product-pink">
+                        <span class="product-badge">HOT!</span>
+                        <img src="images/cherry-tee.jpg" alt="Cherry Chaos Tee">
+                        <button class="quick-add"
+                            data-product="Cherry Chaos Tee"
+                            data-price="799"
+                            data-image="images/cherry-tee.jpg">+</button>
+                    </div>
+                    <div class="product-info">
+                        <div>
+                            <h3>Cherry Chaos Tee</h3>
+                            <p>Oversized cotton tee</p>
+                        </div>
+                        <strong>₹799</strong>
+                    </div>
+                </article>
+
+                <article class="product-card" data-category="hoodies">
+                    <div class="product-image product-green">
+                        <span class="product-badge">NEW</span>
+                        <img src="images/offline-hoodie.jpg" alt="Offline Hoodie">
+                        <button class="quick-add"
+                            data-product="Offline Hoodie"
+                            data-price="1499"
+                            data-image="images/offline-hoodie.jpg">+</button>
+                    </div>
+                    <div class="product-info">
+                        <div>
+                            <h3>Offline Hoodie</h3>
+                            <p>Heavyweight comfort hoodie</p>
+                        </div>
+                        <strong>₹1,499</strong>
+                    </div>
+                </article>
+
+                <article class="product-card" data-category="accessories">
+                    <div class="product-image product-purple">
+                        <span class="product-badge">CUTE</span>
+                        <img src="images/no-thoughts-cap.jpg" alt="No Thoughts Cap">
+                        <button class="quick-add"
+                            data-product="No Thoughts Cap"
+                            data-price="499"
+                            data-image="images/no-thoughts-cap.jpg">+</button>
+                    </div>
+                    <div class="product-info">
+                        <div>
+                            <h3>No Thoughts Cap</h3>
+                            <p>Embroidered everyday cap</p>
+                        </div>
+                        <strong>₹499</strong>
+                    </div>
+                </article>
+
+                <article class="product-card" data-category="tees">
+                    <div class="product-image product-orange">
+                        <span class="product-badge">LOUD</span>
+                        <img src="images/drama-tee.jpg" alt="Drama Club Tee">
+                        <button class="quick-add"
+                            data-product="Drama Club Tee"
+                            data-price="899"
+                            data-image="images/drama-tee.jpg">+</button>
+                    </div>
+                    <div class="product-info">
+                        <div>
+                            <h3>Drama Club Tee</h3>
+                            <p>Graphic relaxed-fit tee</p>
+                        </div>
+                        <strong>₹899</strong>
+                    </div>
+                </article>
+
+                <article class="product-card" data-category="hoodies">
+                    <div class="product-image product-blue">
+                        <span class="product-badge">COZY</span>
+                        <img src="images/cloud-hoodie.jpg" alt="Cloud Nine Hoodie">
+                        <button class="quick-add"
+                            data-product="Cloud Nine Hoodie"
+                            data-price="1599"
+                            data-image="images/cloud-hoodie.jpg">+</button>
+                    </div>
+                    <div class="product-info">
+                        <div>
+                            <h3>Cloud Nine Hoodie</h3>
+                            <p>Soft pastel pullover</p>
+                        </div>
+                        <strong>₹1,599</strong>
+                    </div>
+                </article>
+
+                <article class="product-card" data-category="accessories">
+                    <div class="product-image product-yellow">
+                        <span class="product-badge">FUN</span>
+                        <img src="images/chaos-tote.jpg" alt="Tiny Chaos Tote">
+                        <button class="quick-add"
+                            data-product="Tiny Chaos Tote"
+                            data-price="399"
+                            data-image="images/chaos-tote.jpg">+</button>
+                    </div>
+                    <div class="product-info">
+                        <div>
+                            <h3>Tiny Chaos Tote</h3>
+                            <p>Printed canvas tote bag</p>
+                        </div>
+                        <strong>₹399</strong>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <section class="story-section" id="story">
+            <div class="story-art">
+                <div class="flower">✿</div>
+                <div class="smiley">☺</div>
+                <div class="star">★</div>
+
+                <div class="story-card">
+                    <span>EST.</span>
+                    <strong>2026</strong>
+                    <p>Born online.<br>Raised by playlists.</p>
+                </div>
+            </div>
+
+            <div class="story-content">
+                <p class="eyebrow">How the loop started</p>
+                <h2>BORING CLOTHES?<br>NOT IN THIS CLUB.</h2>
+
+                <p>
+                    Loop Club began with one simple idea: everyday clothes should feel as expressive
+                    as your favourite playlist. So we create cheerful streetwear with unexpected colours,
+                    oversized graphics and plenty of personality.
+                </p>
+
+                <a href="#newsletter" class="text-link">Join our strange little universe →</a>
+            </div>
+        </section>
+
+        <section class="newsletter" id="newsletter">
+            <div class="newsletter-sticker">NO<br>SPAM.<br>PROMISE.</div>
+
+            <p class="eyebrow">Secret drops and tiny surprises</p>
+            <h2>GET CLUB MAIL 💌</h2>
+
+            <p>
+                Join our mailing list for new releases, discounts,
+                styling ideas and occasional nonsense.
+            </p>
+
+            <form id="newsletterForm">
+                <input type="email" id="emailInput" placeholder="your@email.com" required>
+                <button type="submit">Join the club</button>
+            </form>
+
+            <p id="formMessage"></p>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-logo">LOOP<span>CLUB</span></div>
+        <p>© 2026 Loop Club. Dress louder.</p>
+
+        <div class="social-links">
+            <a href="#">Instagram</a>
+            <a href="#">Pinterest</a>
+            <a href="#">TikTok</a>
+        </div>
+    </footer>
+
+    <div id="toast" class="toast">Added to your cart ✦</div>
+
+    <script src="script.js"></script>
+</body>
+</html>
